@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1041,
+  "structure": "umbrella",
+  "slug": "canberrahomeloanbroker-158",
+  "project": "mortgage-broker-canberra-before-you-start-af37f0f0a15e3ba1909d6",
+  "parent_t1_ref": "canberrahomeloanbroker-013",
+  "node_role": "buffer",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage broker canberra before you start",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-canberra-before-you-start-af37f0f0a15e3ba1909d6/",
+  "tier": "T2",
+  "writeback_nonce": "daeaf7c0a6b6f32f",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/canberrahomeloanbroker-013/mortgage-broker-canberra.html",
+      "anchor": "Mortgage Broker Canberra: A Practical Borrower Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
